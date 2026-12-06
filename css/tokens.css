@@ -1,0 +1,44 @@
+/* TimAVA brand tokens, v1.0.0. The only source of brand values. Do not edit. */
+:root {
+  --colour-lava: #EE5A2F;
+  --colour-gold: #E0B25A;
+  --colour-deep-gold: #B8862E;
+  --colour-ink: #16120F;
+  --colour-cream: #F4F1EA;
+  --colour-ash: #A9AEB4;
+  --colour-basalt: #5B6067;
+  --font-family-heading: Outfit, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-family-body: Outfit, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono: "JetBrains Mono", SFMono-Regular, Consolas, monospace;
+  --font-weight-400: 400;
+  --font-weight-600: 600;
+  --font-size-display: 64px;
+  --font-size-h1: 40px;
+  --font-size-h2: 28px;
+  --font-size-body: 17px;
+  --font-size-small: 14px;
+  --font-size-code: 15px;
+  --font-line-height-display: 1.05;
+  --font-line-height-h1: 1.15;
+  --font-line-height-h2: 1.25;
+  --font-line-height-body: 1.55;
+  --font-line-height-small: 1.5;
+  --font-line-height-code: 1.5;
+  --duration-quick: 150ms;
+  --duration-normal: 220ms;
+  --duration-slow: 320ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --easing-exit: cubic-bezier(0.4, 0, 1, 1);
+  --size-logo-minimum: 96px;
+  --semantic-accent: var(--colour-lava);
+  --semantic-link: var(--colour-lava);
+  --semantic-surface: var(--colour-ink);
+  --semantic-text: var(--colour-cream);
+  --semantic-secondary: var(--colour-ash);
+  --ground-line: #2E2823;  /* brand.json ground.line */
+  --ground-panel: #1E1915;  /* brand.json ground.panel */
+  --ground-faint: #7C8288;  /* brand.json ground.faint */
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-quick: 0ms; --duration-normal: 0ms; --duration-slow: 0ms; }
+}
